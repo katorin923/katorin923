@@ -4,7 +4,7 @@
 
 [个人博客](https://katorinfun.com/)　[项目展示](https://katorinfun.com/projects)　[技术文章](https://katorinfun.com/articles)
 
-## 三个项目，三个我想弄明白的问题
+## 四个项目，四个我想弄明白的问题
 
 ### [存档商店](https://github.com/katorin923/archive-mall) · 2026
 
@@ -23,6 +23,14 @@
 我用 FastAPI 和 SQLite 做了一个本地知识库助手。回答下方可以展开 BM25 命中的片段，也可以核对 Bangumi 查询返回的条目。仓库里有一个不需要模型密钥的短追问测试。
 
 [看检索实现](https://github.com/katorin923/zheye-agent/blob/main/server.py) · [读检索实验](https://katorinfun.com/articles/3)
+
+### [VoiceStudio](https://github.com/katorin923/voice-studio) · 2026
+
+**能不能让角色保留自己的声音，又跟着我示范的节奏说话？**
+
+我把配音分成两部分。示范录音提供语速和停顿，角色音色由本机的 Qwen3-TTS 合成。工作台可以盲听多个候选，逐句确认后导出 WAV、字幕和时间轴。仓库包含无需模型即可运行的测试。
+
+[看配音计划生成逻辑](https://github.com/katorin923/voice-studio/blob/main/engine.py) · [读配音工作台开发笔记](https://katorinfun.com/articles/5)
 
 ### [个人博客](https://github.com/katorin923/katorin-blog-springboot) · 2025 年初版
 
